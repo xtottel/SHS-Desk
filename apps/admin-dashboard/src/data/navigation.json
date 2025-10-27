@@ -1,0 +1,77 @@
+{
+  "navMain": [
+    { "title": "Dashboard", "url": "/admin", "icon": "home" },
+    {
+      "title": "Schools",
+      "url": "/admin/schools",
+      "items": [
+        { "title": "All Schools", "url": "/admin/schools/all" },
+        { "title": "Pending Verification", "url": "/admin/schools/pending" },
+        { "title": "Create / Approve School", "url": "/admin/schools/create" }
+      ]
+    },
+    {
+      "title": "Users & Roles",
+      "url": "/admin/users",
+      "items": [
+        { "title": "All Users", "url": "/admin/users/all" },
+        { "title": "Roles & Permissions", "url": "/admin/users/roles" },
+        { "title": "Invite / Create User", "url": "/admin/users/create" }
+      ]
+    },
+    {
+      "title": "PIN Management",
+      "url": "/admin/pins",
+      "items": [
+        { "title": "Generate PINs", "url": "/admin/pins/generate" },
+        { "title": "PIN Batches", "url": "/admin/pins/batches" },
+        { "title": "PIN Usage & Audit", "url": "/admin/pins/usage" }
+      ]
+    },
+    {
+      "title": "Payments",
+      "url": "/admin/payments",
+      "items": [
+        { "title": "Transactions", "url": "/admin/payments/transactions" },
+        { "title": "Subscriptions", "url": "/admin/payments/subscriptions" },
+        { "title": "Payouts", "url": "/admin/payments/payouts" }
+      ]
+    },
+    {
+      "title": "Analytics",
+      "url": "/admin/analytics",
+      "items": [
+        { "title": "System Overview", "url": "/admin/analytics/overview" },
+        { "title": "Revenue", "url": "/admin/analytics/revenue" },
+        { "title": "Active Schools & Users", "url": "/admin/analytics/activity" }
+      ]
+    },
+    {
+      "title": "Integrations",
+      "url": "/admin/integrations",
+      "items": [
+        { "title": "SMS & Email", "url": "/admin/integrations/comm" },
+        { "title": "Payment Gateways", "url": "/admin/integrations/payments" },
+        { "title": "School APIs", "url": "/admin/integrations/apis" }
+      ]
+    },
+    {
+      "title": "Audit Logs",
+      "url": "/admin/audit",
+      "items": [
+        { "title": "System Logs", "url": "/admin/audit/system" },
+        { "title": "User Activity", "url": "/admin/audit/users" },
+        { "title": "Result Change History", "url": "/admin/audit/results" }
+      ]
+    },
+    {
+      "title": "Settings",
+      "url": "/admin/settings",
+      "items": [
+        { "title": "Platform Settings", "url": "/admin/settings/platform" },
+        { "title": "Billing & Plans", "url": "/admin/settings/billing" }
+      ]
+    },
+    { "title": "Support", "url": "/admin/support", "items": [ { "title": "Tickets", "url": "/admin/support/tickets" } ] }
+  ]
+}

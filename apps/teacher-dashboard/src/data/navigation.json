@@ -1,0 +1,49 @@
+{
+  "navMain": [
+    { "title": "Dashboard", "url": "/dashboard", "icon": "home" },
+    {
+      "title": "My Classes",
+      "url": "/dashboard/classes",
+      "items": [
+        { "title": "Assigned Classes", "url": "/dashboard/classes/assigned" },
+        { "title": "Class Students", "url": "/dashboard/classes/students" },
+        { "title": "Attendance", "url": "/dashboard/classes/attendance" }
+      ]
+    },
+    {
+      "title": "Results",
+      "url": "/dashboard/results",
+      "items": [
+        {
+          "title": "Enter Results",
+          "url": "/dashboard/results/enter"
+        },
+        { "title": "Bulk Upload (CSV)", "url": "/dashboard/results/upload" },
+        { "title": "Submitted Results", "url": "/dashboard/results/submitted" }
+      ]
+    },
+    {
+      "title": "Performance",
+      "url": "/dashboard/performance",
+      "items": [
+        {
+          "title": "Subject Performance",
+          "url": "/dashboard/performance/subject"
+        },
+        { "title": "Class Analytics", "url": "/dashboard/performance/class" },
+        {
+          "title": "Semester Summary",
+          "url": "/dashboard/performance/semester"
+        }
+      ]
+    },
+    {
+      "title": "Settings",
+      "url": "/dashboard/settings",
+      "items": [
+        { "title": "Profile", "url": "/dashboard/settings/profile" },
+        { "title": "Change Password", "url": "/dashboard/settings/password" }
+      ]
+    }
+  ]
+}

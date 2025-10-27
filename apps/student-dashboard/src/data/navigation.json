@@ -1,0 +1,18 @@
+{
+  "navMain": [
+    { "title": "Dashboard", "url": "/dashboard", "icon": "home" },
+    { "title": "My Subjects", "url": "/subjects", "icon": "book" },
+    { "title": "My Results", "url": "/results" },
+    { "title": "My Rankings", "url": "/performance" },
+    {
+      "title": "Access Token",
+      "url": "/token",
+      "items": [
+        { "title": "Buy Token", "url": "/token/buy" },
+        { "title": "Token History", "url": "/token/history" }
+      ]
+    },
+    { "title": "Profile", "url": "/profile", "icon": "user" }
+    
+  ]
+}

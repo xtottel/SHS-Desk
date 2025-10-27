@@ -1,0 +1,114 @@
+{
+  "navMain": [
+    { "title": "Dashboard", "url": "/dashboard", "icon": "home" },
+    {
+      "title": "School Setup",
+      "url": "/dashboard/school",
+      "items": [
+        { "title": "Overview", "url": "/dashboard/school/overview" },
+        {
+          "title": "Academic Years & Semesters",
+          "url": "/dashboard/school/years"
+        },
+        {
+          "title": "Departments & Programmes",
+          "url": "/dashboard/school/departments"
+        },
+        { "title": "Courses & Subjects", "url": "/dashboard/school/subjects" }
+      ]
+    },
+    {
+      "title": "Classes",
+      "url": "/dashboard/classes",
+      "items": [
+        { "title": "All Classes", "url": "/dashboard/classes/all" },
+        { "title": "Create Class", "url": "/dashboard/classes/create" },
+        { "title": "Assign Teachers", "url": "/dashboard/classes/assign" }
+      ]
+    },
+    {
+      "title": "Students",
+      "url": "/dashboard/students",
+      "items": [
+        { "title": "All Students", "url": "/dashboard/students/all" },
+        { "title": "Add / Edit Student", "url": "/dashboard/students/manage" },
+        { "title": "Import CSV", "url": "/dashboard/students/import" }
+      ]
+    },
+    {
+      "title": "Teachers",
+      "url": "/dashboard/teachers",
+      "items": [
+        { "title": "All Teachers", "url": "/dashboard/teachers/all" },
+        { "title": "Invite Teacher", "url": "/dashboard/teachers/invite" },
+        {
+          "title": "Teacher Assignments",
+          "url": "/dashboard/teachers/assignments"
+        }
+      ]
+    },
+    {
+      "title": "Results Management",
+      "url": "/dashboard/results",
+      "items": [
+        { "title": "Pending Approvals", "url": "/dashboard/results/pending" },
+        { "title": "Approve & Publish", "url": "/dashboard/results/approve" },
+        { "title": "Published Results", "url": "/dashboard/results/published" },
+        {
+          "title": "Result Change Requests",
+          "url": "/dashboard/results/requests"
+        }
+      ]
+    },
+    {
+      "title": "PIN & Sales",
+      "url": "/dashboard/pins",
+      "items": [
+        {
+          "title": "Generate / Purchase PINs",
+          "url": "/dashboard/pins/generate"
+        },
+        {
+          "title": "Distribute / Print Cards",
+          "url": "/dashboard/pins/distribute"
+        },
+        { "title": "PIN Usage", "url": "/dashboard/pins/usage" }
+      ]
+    },
+    {
+      "title": "Analytics",
+      "url": "/dashboard/analytics",
+      "items": [
+        { "title": "School Performance", "url": "/dashboard/analytics/school" },
+        { "title": "Class Rankings", "url": "/dashboard/analytics/class" },
+        { "title": "Course Rankings", "url": "/dashboard/analytics/course" },
+        { "title": "Subject Insights", "url": "/dashboard/analytics/subjects" }
+      ]
+    },
+    {
+      "title": "Communication",
+      "url": "/dashboard/messages",
+      "items": [
+        { "title": "Inbox", "url": "/dashboard/messages/inbox" },
+        { "title": "Send Notice", "url": "/dashboard/messages/send" },
+        { "title": "Parent Contacts", "url": "/dashboard/messages/parents" }
+      ]
+    },
+    {
+      "title": "Settings",
+      "url": "/dashboard/settings",
+      "items": [
+        { "title": "Profile", "url": "/dashboard/settings/profile" },
+        { "title": "School Settings", "url": "/dashboard/settings/school" }
+      ]
+    },
+    {
+      "title": "Support",
+      "url": "/dashboard/support",
+      "items": [
+        { "title": "Help Center", "url": "/dashboard/support/help" },
+        { "title": "Contact Admin", "url": "/dashboard/support/contact" }
+      ]
+    }
+  ]
+}
